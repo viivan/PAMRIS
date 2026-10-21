@@ -1,0 +1,4 @@
+# PAMRIS 运行依赖（Python 3.12 + CUDA 12.6）
+# torch 需从 PyTorch 官方 cu126 索引安装，见 setup_env.ps1 或 README
+numpy>=1.26
+matplotlib>=3.8
